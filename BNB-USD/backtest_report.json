@@ -1,0 +1,3166 @@
+{
+  "report_type": "CRYPTO SPOT PRICE-SIGNAL RESEARCH for BNB-USD. Long-only. Paper only.",
+  "symbol": "BNB-USD",
+  "generated_at": "2026-12-19 09:20:03.434508+00:00",
+  "data": {
+    "first": "2025-10-22 18:45:00+00:00",
+    "last": "2026-12-19 09:00:00+00:00",
+    "bars": 40570,
+    "days": 424,
+    "splits_days": {
+      "train": 212,
+      "val": 106,
+      "oos": 106
+    },
+    "buy_and_hold_oos_pct": -37.0
+  },
+  "assumptions": {
+    "entry_candle_minutes": 15,
+    "fee_pct_per_side": 0.1,
+    "slippage_pct_per_side": 0.05,
+    "entry": "next bar open + slippage",
+    "ambiguous_bars": "stop first",
+    "target_fill": "requires trade-through by the slippage buffer",
+    "max_trades_per_day": 6,
+    "cooldown_minutes": 30,
+    "direction": "long only (spot)"
+  },
+  "baseline_1h_trend": {
+    "out_of_sample": {
+      "trades": 28,
+      "win_rate": 0.286,
+      "avg_win_R": 0.898,
+      "avg_loss_R": -1.607,
+      "gross_expectancy_R": -0.02,
+      "net_expectancy_R": -0.891,
+      "cost_per_trade_R": 0.871,
+      "total_net_R": -24.96,
+      "profit_factor": 0.22,
+      "max_drawdown_R": 28.85,
+      "longest_losing_streak": 13,
+      "t_stat": -3.58,
+      "ci_level": 0.9996,
+      "ci_low": -1.711,
+      "ci_high": -0.038
+    },
+    "all_sample": {
+      "trades": 137,
+      "win_rate": 0.292,
+      "avg_win_R": 1.022,
+      "avg_loss_R": -1.715,
+      "gross_expectancy_R": -0.002,
+      "net_expectancy_R": -0.916,
+      "cost_per_trade_R": 0.913,
+      "total_net_R": -125.43,
+      "profit_factor": 0.25,
+      "max_drawdown_R": 126.33,
+      "longest_losing_streak": 13,
+      "t_stat": -7.82,
+      "ci_level": 0.9996,
+      "ci_low": -1.273,
+      "ci_high": -0.513
+    }
+  },
+  "chart_exits": {
+    "question": "At the same dollar risk per trade, do stops and targets taken from support/resistance zones earn more than fixed ATR exits on the same entries?",
+    "pooled_out_of_sample": {
+      "paired_trades": 34,
+      "mean_difference_R": -0.13,
+      "ci_low": -0.376,
+      "ci_high": 0.084,
+      "atr_exp_R": -0.922,
+      "chart_exp_R": -1.052
+    },
+    "pooled_all_sample": {
+      "paired_trades": 143,
+      "mean_difference_R": 0.066,
+      "ci_low": -0.102,
+      "ci_high": 0.244,
+      "atr_exp_R": -0.802,
+      "chart_exp_R": -0.736
+    },
+    "verdict": "INSUFFICIENT_SAMPLE",
+    "verdict_reason": "only 34 paired out-of-sample trades; at least 100 are needed",
+    "per_strategy": {
+      "trend_pullback": {
+        "all_sample": {
+          "trades": 445,
+          "with_chart_plan": 72,
+          "skipped_no_clean_plan": 373,
+          "skip_reasons": {
+            "stop would be too wide": 224,
+            "no room before resistance": 145,
+            "chart analysis unavailable": 2,
+            "no support zone for a stop": 2
+          },
+          "atr_exp_R_all": -0.837,
+          "atr_total_R_all": -372.4,
+          "atr_exp_R_same_trades": -0.78,
+          "chart_exp_R_same_trades": -0.586,
+          "mean_difference_R": 0.194,
+          "diff_ci_low": -0.06,
+          "diff_ci_high": 0.492,
+          "chart_total_R_skips_as_zero": -42.2,
+          "chart_win_rate": 0.278,
+          "atr_win_rate_same_trades": 0.333
+        },
+        "out_of_sample": {
+          "trades": 84,
+          "with_chart_plan": 19,
+          "skipped_no_clean_plan": 65,
+          "skip_reasons": {
+            "stop would be too wide": 38,
+            "no room before resistance": 26,
+            "no support zone for a stop": 1
+          },
+          "atr_exp_R_all": -0.895,
+          "atr_total_R_all": -75.2,
+          "atr_exp_R_same_trades": -0.681,
+          "chart_exp_R_same_trades": -0.77,
+          "mean_difference_R": -0.09,
+          "diff_ci_low": -0.444,
+          "diff_ci_high": 0.192,
+          "chart_total_R_skips_as_zero": -14.6,
+          "chart_win_rate": 0.211,
+          "atr_win_rate_same_trades": 0.316
+        }
+      },
+      "donchian_breakout": {
+        "all_sample": {
+          "trades": 171,
+          "with_chart_plan": 52,
+          "skipped_no_clean_plan": 119,
+          "skip_reasons": {
+            "stop would be too wide": 70,
+            "no room before resistance": 48,
+            "no support zone for a stop": 1
+          },
+          "atr_exp_R_all": -0.555,
+          "atr_total_R_all": -94.9,
+          "atr_exp_R_same_trades": -0.619,
+          "chart_exp_R_same_trades": -0.727,
+          "mean_difference_R": -0.109,
+          "diff_ci_low": -0.38,
+          "diff_ci_high": 0.153,
+          "chart_total_R_skips_as_zero": -37.8,
+          "chart_win_rate": 0.25,
+          "atr_win_rate_same_trades": 0.308
+        },
+        "out_of_sample": {
+          "trades": 35,
+          "with_chart_plan": 11,
+          "skipped_no_clean_plan": 24,
+          "skip_reasons": {
+            "stop would be too wide": 16,
+            "no room before resistance": 8
+          },
+          "atr_exp_R_all": -0.816,
+          "atr_total_R_all": -28.6,
+          "atr_exp_R_same_trades": -0.979,
+          "chart_exp_R_same_trades": -1.264,
+          "mean_difference_R": -0.286,
+          "diff_ci_low": -0.828,
+          "diff_ci_high": 0.04,
+          "chart_total_R_skips_as_zero": -13.9,
+          "chart_win_rate": 0.091,
+          "atr_win_rate_same_trades": 0.182
+        }
+      },
+      "squeeze_breakout": {
+        "all_sample": {
+          "trades": 104,
+          "with_chart_plan": 18,
+          "skipped_no_clean_plan": 86,
+          "skip_reasons": {
+            "stop would be too wide": 61,
+            "no room before resistance": 25
+          },
+          "atr_exp_R_all": -1.049,
+          "atr_total_R_all": -109.1,
+          "atr_exp_R_same_trades": -1.476,
+          "chart_exp_R_same_trades": -1.411,
+          "mean_difference_R": 0.065,
+          "diff_ci_low": -0.186,
+          "diff_ci_high": 0.278,
+          "chart_total_R_skips_as_zero": -25.4,
+          "chart_win_rate": 0.0,
+          "atr_win_rate_same_trades": 0.111
+        },
+        "out_of_sample": {
+          "trades": 14,
+          "with_chart_plan": 4,
+          "skipped_no_clean_plan": 10,
+          "skip_reasons": {
+            "no room before resistance": 6,
+            "stop would be too wide": 4
+          },
+          "atr_exp_R_all": -0.64,
+          "atr_total_R_all": -9.0,
+          "atr_exp_R_same_trades": -1.912,
+          "chart_exp_R_same_trades": -1.803,
+          "mean_difference_R": 0.109,
+          "diff_ci_low": -0.006,
+          "diff_ci_high": 0.224,
+          "chart_total_R_skips_as_zero": -7.2,
+          "chart_win_rate": 0.0,
+          "atr_win_rate_same_trades": 0.0
+        }
+      },
+      "oversold_bounce": {
+        "all_sample": {
+          "trades": 76,
+          "with_chart_plan": 1,
+          "skipped_no_clean_plan": 75,
+          "skip_reasons": {
+            "no room before resistance": 40,
+            "stop would be too wide": 32,
+            "no support zone for a stop": 3
+          },
+          "atr_exp_R_all": -0.713,
+          "atr_total_R_all": -54.2,
+          "atr_exp_R_same_trades": 0.213,
+          "chart_exp_R_same_trades": 0.199,
+          "mean_difference_R": -0.014,
+          "diff_ci_low": NaN,
+          "diff_ci_high": NaN,
+          "chart_total_R_skips_as_zero": 0.2,
+          "chart_win_rate": 1.0,
+          "atr_win_rate_same_trades": 1.0
+        },
+        "out_of_sample": {
+          "trades": 14,
+          "with_chart_plan": 0,
+          "skipped_no_clean_plan": 14,
+          "skip_reasons": {
+            "no room before resistance": 8,
+            "stop would be too wide": 5,
+            "no support zone for a stop": 1
+          },
+          "atr_exp_R_all": -0.532,
+          "atr_total_R_all": -7.5
+        }
+      }
+    },
+    "notes": [
+      "Compared on identical entries; R is measured against each method's own stop, so both risk the same dollars per trade.",
+      "Trades with no clean chart plan are passed by the chart method; see the skip counts and the 'skips as zero' totals.",
+      "Chart zones at each entry use only candles that had closed by then."
+    ]
+  },
+  "strategies": {
+    "trend_pullback": {
+      "label": "trend_pullback@1.0#1458e1ec",
+      "spec": {
+        "name": "trend_pullback",
+        "version": "1.0",
+        "hypothesis": "When the 1-hour and 4-hour trends are up, a shallow dip to the 21-bar average that is bought back tends to continue up.",
+        "why_crypto": "Crypto trends persist for hours to days, and dips in a trend are bought quickly because the market never closes.",
+        "trigger": "close of the candle above the prior candle's high after touching the 21-bar average, with the 1h and 4h trend up and Bitcoin not falling.",
+        "stop_logic": "1.5 x ATR below entry.",
+        "targets": "Half at 1.5R, half at 3R (stop to entry after the first).",
+        "holding": "30 minutes to 6 hours"
+      },
+      "stop_atr": 1.5,
+      "t1_r": 1.5,
+      "t2_r": 3.0,
+      "blended_rr": 2.25,
+      "all_sample_in_sample_reference": {
+        "trades": 445,
+        "win_rate": 0.27,
+        "avg_win_R": 1.087,
+        "avg_loss_R": -1.547,
+        "gross_expectancy_R": -0.039,
+        "net_expectancy_R": -0.837,
+        "cost_per_trade_R": 0.798,
+        "total_net_R": -372.42,
+        "profit_factor": 0.26,
+        "max_drawdown_R": 377.23,
+        "longest_losing_streak": 15,
+        "t_stat": -13.73,
+        "ci_level": 0.9996,
+        "ci_low": -1.025,
+        "ci_high": -0.618
+      },
+      "train": {
+        "trades": 224,
+        "win_rate": 0.286,
+        "avg_win_R": 1.05,
+        "avg_loss_R": -1.556,
+        "gross_expectancy_R": -0.023,
+        "net_expectancy_R": -0.812,
+        "cost_per_trade_R": 0.789,
+        "total_net_R": -181.86,
+        "profit_factor": 0.27,
+        "max_drawdown_R": 183.59,
+        "longest_losing_streak": 15,
+        "t_stat": -9.43,
+        "ci_level": 0.9996,
+        "ci_low": -1.078,
+        "ci_high": -0.544
+      },
+      "validation": {
+        "trades": 137,
+        "win_rate": 0.255,
+        "avg_win_R": 1.076,
+        "avg_loss_R": -1.501,
+        "gross_expectancy_R": -0.002,
+        "net_expectancy_R": -0.842,
+        "cost_per_trade_R": 0.841,
+        "total_net_R": -115.4,
+        "profit_factor": 0.25,
+        "max_drawdown_R": 118.05,
+        "longest_losing_streak": 12,
+        "t_stat": -7.77,
+        "ci_level": 0.9996,
+        "ci_low": -1.187,
+        "ci_high": -0.47
+      },
+      "out_of_sample_reported_once": {
+        "trades": 84,
+        "win_rate": 0.25,
+        "avg_win_R": 1.217,
+        "avg_loss_R": -1.599,
+        "gross_expectancy_R": -0.142,
+        "net_expectancy_R": -0.895,
+        "cost_per_trade_R": 0.753,
+        "total_net_R": -75.16,
+        "profit_factor": 0.25,
+        "max_drawdown_R": 76.86,
+        "longest_losing_streak": 12,
+        "t_stat": -6.23,
+        "ci_level": 0.9996,
+        "ci_low": -1.344,
+        "ci_high": -0.452
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 54,
+          "net_expectancy_R": -0.982
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 13,
+          "net_expectancy_R": -0.9
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 35,
+          "net_expectancy_R": -0.447
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 38,
+          "net_expectancy_R": -0.852
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 37,
+          "net_expectancy_R": -0.916
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 36,
+          "net_expectancy_R": -0.538
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 36,
+          "net_expectancy_R": -1.113
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 38,
+          "net_expectancy_R": -1.303
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 34,
+          "net_expectancy_R": -0.432
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 31,
+          "net_expectancy_R": -0.978
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 22,
+          "net_expectancy_R": -1.09
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 21,
+          "net_expectancy_R": -0.883
+        }
+      ],
+      "folds_positive_fraction": 0.0,
+      "by_regime_descriptive": {
+        "transition": {
+          "trades": 120,
+          "win_rate": 0.225,
+          "net_expectancy_R": -0.987,
+          "total_net_R": -118.44
+        },
+        "trend": {
+          "trades": 325,
+          "win_rate": 0.286,
+          "net_expectancy_R": -0.781,
+          "total_net_R": -253.98
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 78,
+          "win_rate": 0.333,
+          "net_expectancy_R": -0.702,
+          "total_net_R": -54.79
+        },
+        "04-08h UTC": {
+          "trades": 50,
+          "win_rate": 0.28,
+          "net_expectancy_R": -0.786,
+          "total_net_R": -39.28
+        },
+        "08-12h UTC": {
+          "trades": 72,
+          "win_rate": 0.306,
+          "net_expectancy_R": -0.815,
+          "total_net_R": -58.69
+        },
+        "12-16h UTC": {
+          "trades": 102,
+          "win_rate": 0.284,
+          "net_expectancy_R": -0.776,
+          "total_net_R": -79.11
+        },
+        "16-20h UTC": {
+          "trades": 66,
+          "win_rate": 0.227,
+          "net_expectancy_R": -0.848,
+          "total_net_R": -55.98
+        },
+        "20-24h UTC": {
+          "trades": 77,
+          "win_rate": 0.182,
+          "net_expectancy_R": -1.098,
+          "total_net_R": -84.57
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.377,
+            "win_rate": 0.286,
+            "total_net_R": -31.7
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.481,
+            "win_rate": 0.286,
+            "total_net_R": -40.4
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.636,
+            "win_rate": 0.286,
+            "total_net_R": -53.4
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.895,
+            "win_rate": 0.25,
+            "total_net_R": -75.2
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.412,
+            "win_rate": 0.214,
+            "total_net_R": -118.6
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -2.447,
+            "win_rate": 0.131,
+            "total_net_R": -205.6
+          }
+        ],
+        "breakeven_fee_pct": -0.073,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.285,
+            "win_rate": 0.328,
+            "total_net_R": -126.7
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.395,
+            "win_rate": 0.328,
+            "total_net_R": -175.8
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.561,
+            "win_rate": 0.319,
+            "total_net_R": -249.5
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.837,
+            "win_rate": 0.27,
+            "total_net_R": -372.4
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.389,
+            "win_rate": 0.202,
+            "total_net_R": -618.2
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -2.494,
+            "win_rate": 0.097,
+            "total_net_R": -1109.7
+          }
+        ],
+        "breakeven_fee_pct": -0.052,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 84 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "donchian_breakout": {
+      "label": "donchian_breakout@1.0#2c43d62c",
+      "spec": {
+        "name": "donchian_breakout",
+        "version": "1.0",
+        "hypothesis": "A strong close above the highest price of the last 24 hours, on heavy volume, tends to keep running.",
+        "why_crypto": "Crypto momentum is persistent, and with no market close, breakouts are not erased by an overnight gap-and-fade.",
+        "trigger": "First candle close above the prior 24-hour high, closing in the top 30% of its range, with volume at least 1.5x normal.",
+        "stop_logic": "2 x ATR below entry (breakouts need room).",
+        "targets": "Half at 1.5R, half at 3R.",
+        "holding": "1 to 12 hours"
+      },
+      "stop_atr": 2.0,
+      "t1_r": 1.5,
+      "t2_r": 3.0,
+      "blended_rr": 2.25,
+      "all_sample_in_sample_reference": {
+        "trades": 171,
+        "win_rate": 0.333,
+        "avg_win_R": 1.198,
+        "avg_loss_R": -1.432,
+        "gross_expectancy_R": 0.033,
+        "net_expectancy_R": -0.555,
+        "cost_per_trade_R": 0.588,
+        "total_net_R": -94.94,
+        "profit_factor": 0.42,
+        "max_drawdown_R": 94.51,
+        "longest_losing_streak": 12,
+        "t_stat": -5.41,
+        "ci_level": 0.9996,
+        "ci_low": -0.908,
+        "ci_high": -0.236
+      },
+      "train": {
+        "trades": 87,
+        "win_rate": 0.356,
+        "avg_win_R": 1.333,
+        "avg_loss_R": -1.389,
+        "gross_expectancy_R": 0.148,
+        "net_expectancy_R": -0.419,
+        "cost_per_trade_R": 0.567,
+        "total_net_R": -36.45,
+        "profit_factor": 0.53,
+        "max_drawdown_R": 34.78,
+        "longest_losing_streak": 12,
+        "t_stat": -2.78,
+        "ci_level": 0.9996,
+        "ci_low": -0.881,
+        "ci_high": 0.031
+      },
+      "validation": {
+        "trades": 49,
+        "win_rate": 0.327,
+        "avg_win_R": 1.294,
+        "avg_loss_R": -1.534,
+        "gross_expectancy_R": 0.048,
+        "net_expectancy_R": -0.611,
+        "cost_per_trade_R": 0.659,
+        "total_net_R": -29.92,
+        "profit_factor": 0.41,
+        "max_drawdown_R": 34.7,
+        "longest_losing_streak": 7,
+        "t_stat": -3.0,
+        "ci_level": 0.9996,
+        "ci_low": -1.229,
+        "ci_high": 0.141
+      },
+      "out_of_sample_reported_once": {
+        "trades": 35,
+        "win_rate": 0.286,
+        "avg_win_R": 0.629,
+        "avg_loss_R": -1.394,
+        "gross_expectancy_R": -0.277,
+        "net_expectancy_R": -0.816,
+        "cost_per_trade_R": 0.539,
+        "total_net_R": -28.56,
+        "profit_factor": 0.18,
+        "max_drawdown_R": 29.15,
+        "longest_losing_streak": 5,
+        "t_stat": -4.8,
+        "ci_level": 0.9996,
+        "ci_low": -1.36,
+        "ci_high": -0.13
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 17,
+          "net_expectancy_R": -0.451
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 5,
+          "net_expectancy_R": -0.732
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 12,
+          "net_expectancy_R": 0.26
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 13,
+          "net_expectancy_R": -0.316
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 17,
+          "net_expectancy_R": -0.534
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 14,
+          "net_expectancy_R": -0.347
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 11,
+          "net_expectancy_R": -0.978
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 10,
+          "net_expectancy_R": -1.124
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 16,
+          "net_expectancy_R": -0.374
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 13,
+          "net_expectancy_R": -0.804
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 10,
+          "net_expectancy_R": -1.138
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 9,
+          "net_expectancy_R": -0.608
+        }
+      ],
+      "folds_positive_fraction": 0.08333333333333333,
+      "by_regime_descriptive": {
+        "range": {
+          "trades": 33,
+          "win_rate": 0.303,
+          "net_expectancy_R": -0.564,
+          "total_net_R": -18.61
+        },
+        "transition": {
+          "trades": 30,
+          "win_rate": 0.267,
+          "net_expectancy_R": -0.615,
+          "total_net_R": -18.45
+        },
+        "trend": {
+          "trades": 108,
+          "win_rate": 0.361,
+          "net_expectancy_R": -0.536,
+          "total_net_R": -57.88
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 31,
+          "win_rate": 0.194,
+          "net_expectancy_R": -0.884,
+          "total_net_R": -27.39
+        },
+        "04-08h UTC": {
+          "trades": 20,
+          "win_rate": 0.25,
+          "net_expectancy_R": -0.842,
+          "total_net_R": -16.85
+        },
+        "08-12h UTC": {
+          "trades": 29,
+          "win_rate": 0.483,
+          "net_expectancy_R": -0.253,
+          "total_net_R": -7.34
+        },
+        "12-16h UTC": {
+          "trades": 44,
+          "win_rate": 0.432,
+          "net_expectancy_R": -0.248,
+          "total_net_R": -10.89
+        },
+        "16-20h UTC": {
+          "trades": 29,
+          "win_rate": 0.276,
+          "net_expectancy_R": -0.585,
+          "total_net_R": -16.95
+        },
+        "20-24h UTC": {
+          "trades": 18,
+          "win_rate": 0.278,
+          "net_expectancy_R": -0.862,
+          "total_net_R": -15.51
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.447,
+            "win_rate": 0.314,
+            "total_net_R": -15.6
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.521,
+            "win_rate": 0.314,
+            "total_net_R": -18.2
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.632,
+            "win_rate": 0.314,
+            "total_net_R": -22.1
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.816,
+            "win_rate": 0.286,
+            "total_net_R": -28.6
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.185,
+            "win_rate": 0.143,
+            "total_net_R": -41.5
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.924,
+            "win_rate": 0.057,
+            "total_net_R": -67.3
+          }
+        ],
+        "breakeven_fee_pct": -0.121,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.145,
+            "win_rate": 0.368,
+            "total_net_R": -24.8
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.227,
+            "win_rate": 0.363,
+            "total_net_R": -38.8
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.35,
+            "win_rate": 0.357,
+            "total_net_R": -59.9
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.555,
+            "win_rate": 0.333,
+            "total_net_R": -94.9
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -0.965,
+            "win_rate": 0.275,
+            "total_net_R": -165.1
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.786,
+            "win_rate": 0.158,
+            "total_net_R": -305.4
+          }
+        ],
+        "breakeven_fee_pct": -0.035,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 35 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "squeeze_breakout": {
+      "label": "squeeze_breakout@1.0#85bf601a",
+      "spec": {
+        "name": "squeeze_breakout",
+        "version": "1.0",
+        "hypothesis": "After an unusually quiet stretch, price often breaks out fast. Buy the first strong close above the upper band.",
+        "why_crypto": "Crypto volatility comes in clusters: long quiet squeezes are followed by sharp moves.",
+        "trigger": "Price range in the quietest fifth of the last week for most of the last hour (or last four candles), then a close above the upper Bollinger band on above-normal volume.",
+        "stop_logic": "1.5 x ATR below entry.",
+        "targets": "Half at 1.5R, half at 3R.",
+        "holding": "30 minutes to 6 hours"
+      },
+      "stop_atr": 1.5,
+      "t1_r": 1.5,
+      "t2_r": 3.0,
+      "blended_rr": 2.25,
+      "all_sample_in_sample_reference": {
+        "trades": 104,
+        "win_rate": 0.24,
+        "avg_win_R": 1.024,
+        "avg_loss_R": -1.705,
+        "gross_expectancy_R": -0.03,
+        "net_expectancy_R": -1.049,
+        "cost_per_trade_R": 1.019,
+        "total_net_R": -109.09,
+        "profit_factor": 0.19,
+        "max_drawdown_R": 107.44,
+        "longest_losing_streak": 24,
+        "t_stat": -8.12,
+        "ci_level": 0.9996,
+        "ci_low": -1.474,
+        "ci_high": -0.63
+      },
+      "train": {
+        "trades": 51,
+        "win_rate": 0.294,
+        "avg_win_R": 1.032,
+        "avg_loss_R": -1.648,
+        "gross_expectancy_R": 0.09,
+        "net_expectancy_R": -0.86,
+        "cost_per_trade_R": 0.95,
+        "total_net_R": -43.84,
+        "profit_factor": 0.26,
+        "max_drawdown_R": 43.78,
+        "longest_losing_streak": 12,
+        "t_stat": -4.5,
+        "ci_level": 0.9996,
+        "ci_low": -1.426,
+        "ci_high": -0.172
+      },
+      "validation": {
+        "trades": 39,
+        "win_rate": 0.128,
+        "avg_win_R": 0.773,
+        "avg_loss_R": -1.769,
+        "gross_expectancy_R": -0.31,
+        "net_expectancy_R": -1.443,
+        "cost_per_trade_R": 1.133,
+        "total_net_R": -56.29,
+        "profit_factor": 0.06,
+        "max_drawdown_R": 56.05,
+        "longest_losing_streak": 24,
+        "t_stat": -8.4,
+        "ci_level": 0.9996,
+        "ci_low": -1.944,
+        "ci_high": -0.805
+      },
+      "out_of_sample_reported_once": {
+        "trades": 14,
+        "win_rate": 0.357,
+        "avg_win_R": 1.249,
+        "avg_loss_R": -1.69,
+        "gross_expectancy_R": 0.313,
+        "net_expectancy_R": -0.64,
+        "cost_per_trade_R": 0.954,
+        "total_net_R": -8.96,
+        "profit_factor": 0.41,
+        "max_drawdown_R": 10.53,
+        "longest_losing_streak": 4,
+        "t_stat": -1.53,
+        "ci_level": 0.9996,
+        "ci_low": -1.818,
+        "ci_high": 0.662
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 9,
+          "net_expectancy_R": -0.504
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 4,
+          "net_expectancy_R": -0.29
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 9,
+          "net_expectancy_R": -0.8
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 6,
+          "net_expectancy_R": -0.266
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 7,
+          "net_expectancy_R": -0.307
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 11,
+          "net_expectancy_R": -1.403
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 10,
+          "net_expectancy_R": -1.609
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 15,
+          "net_expectancy_R": -1.547
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 3,
+          "net_expectancy_R": -0.522
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 5,
+          "net_expectancy_R": -0.101
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 6,
+          "net_expectancy_R": -1.106
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 3,
+          "net_expectancy_R": -0.607
+        }
+      ],
+      "folds_positive_fraction": 0.0,
+      "by_regime_descriptive": {
+        "range": {
+          "trades": 46,
+          "win_rate": 0.239,
+          "net_expectancy_R": -0.991,
+          "total_net_R": -45.58
+        },
+        "transition": {
+          "trades": 16,
+          "win_rate": 0.25,
+          "net_expectancy_R": -1.303,
+          "total_net_R": -20.85
+        },
+        "trend": {
+          "trades": 42,
+          "win_rate": 0.238,
+          "net_expectancy_R": -1.016,
+          "total_net_R": -42.65
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 23,
+          "win_rate": 0.174,
+          "net_expectancy_R": -1.187,
+          "total_net_R": -27.31
+        },
+        "04-08h UTC": {
+          "trades": 9,
+          "win_rate": 0.222,
+          "net_expectancy_R": -1.133,
+          "total_net_R": -10.2
+        },
+        "08-12h UTC": {
+          "trades": 16,
+          "win_rate": 0.375,
+          "net_expectancy_R": -0.815,
+          "total_net_R": -13.04
+        },
+        "12-16h UTC": {
+          "trades": 29,
+          "win_rate": 0.31,
+          "net_expectancy_R": -0.658,
+          "total_net_R": -19.07
+        },
+        "16-20h UTC": {
+          "trades": 5,
+          "win_rate": 0.2,
+          "net_expectancy_R": -1.064,
+          "total_net_R": -5.32
+        },
+        "20-24h UTC": {
+          "trades": 22,
+          "win_rate": 0.136,
+          "net_expectancy_R": -1.553,
+          "total_net_R": -34.16
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": 0.033,
+            "win_rate": 0.429,
+            "total_net_R": 0.5
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.102,
+            "win_rate": 0.429,
+            "total_net_R": -1.4
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.304,
+            "win_rate": 0.357,
+            "total_net_R": -4.3
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.64,
+            "win_rate": 0.357,
+            "total_net_R": -9.0
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.313,
+            "win_rate": 0.286,
+            "total_net_R": -18.4
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -2.659,
+            "win_rate": 0.071,
+            "total_net_R": -37.2
+          }
+        ],
+        "breakeven_fee_pct": 0.005,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.342,
+            "win_rate": 0.317,
+            "total_net_R": -35.5
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.483,
+            "win_rate": 0.317,
+            "total_net_R": -50.2
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.695,
+            "win_rate": 0.288,
+            "total_net_R": -72.3
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -1.049,
+            "win_rate": 0.24,
+            "total_net_R": -109.1
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.756,
+            "win_rate": 0.154,
+            "total_net_R": -182.6
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -3.17,
+            "win_rate": 0.029,
+            "total_net_R": -329.7
+          }
+        ],
+        "breakeven_fee_pct": -0.048,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 14 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "oversold_bounce": {
+      "label": "oversold_bounce@1.0#612af972",
+      "spec": {
+        "name": "oversold_bounce",
+        "version": "1.0",
+        "hypothesis": "A sudden flush far below the normal range snaps back once price turns up (forced sellers are done).",
+        "why_crypto": "Leveraged liquidations create fast wicks well outside the normal range that often retrace within hours.",
+        "trigger": "A bar pierced the lower 2.5-sigma band with RSI under 30 in the last 3 bars, then a close above the prior high and above its own open. Not taken in a 4-hour downtrend.",
+        "stop_logic": "1.5 x ATR below entry.",
+        "targets": "Half at 1R, half at 2R (mean reversion takes quicker profits).",
+        "holding": "15 minutes to 4 hours"
+      },
+      "stop_atr": 1.5,
+      "t1_r": 1.0,
+      "t2_r": 2.0,
+      "blended_rr": 1.5,
+      "all_sample_in_sample_reference": {
+        "trades": 76,
+        "win_rate": 0.316,
+        "avg_win_R": 0.632,
+        "avg_loss_R": -1.333,
+        "gross_expectancy_R": -0.038,
+        "net_expectancy_R": -0.713,
+        "cost_per_trade_R": 0.675,
+        "total_net_R": -54.16,
+        "profit_factor": 0.22,
+        "max_drawdown_R": 54.59,
+        "longest_losing_streak": 8,
+        "t_stat": -5.93,
+        "ci_level": 0.9996,
+        "ci_low": -1.076,
+        "ci_high": -0.325
+      },
+      "train": {
+        "trades": 39,
+        "win_rate": 0.308,
+        "avg_win_R": 0.744,
+        "avg_loss_R": -1.25,
+        "gross_expectancy_R": 0.043,
+        "net_expectancy_R": -0.637,
+        "cost_per_trade_R": 0.68,
+        "total_net_R": -24.82,
+        "profit_factor": 0.26,
+        "max_drawdown_R": 25.25,
+        "longest_losing_streak": 8,
+        "t_stat": -3.7,
+        "ci_level": 0.9996,
+        "ci_low": -1.171,
+        "ci_high": -0.099
+      },
+      "validation": {
+        "trades": 23,
+        "win_rate": 0.261,
+        "avg_win_R": 0.547,
+        "avg_loss_R": -1.48,
+        "gross_expectancy_R": -0.257,
+        "net_expectancy_R": -0.952,
+        "cost_per_trade_R": 0.695,
+        "total_net_R": -21.89,
+        "profit_factor": 0.13,
+        "max_drawdown_R": 20.4,
+        "longest_losing_streak": 6,
+        "t_stat": -4.57,
+        "ci_level": 0.9996,
+        "ci_low": -1.512,
+        "ci_high": -0.246
+      },
+      "out_of_sample_reported_once": {
+        "trades": 14,
+        "win_rate": 0.429,
+        "avg_win_R": 0.491,
+        "avg_loss_R": -1.3,
+        "gross_expectancy_R": 0.095,
+        "net_expectancy_R": -0.532,
+        "cost_per_trade_R": 0.627,
+        "total_net_R": -7.45,
+        "profit_factor": 0.28,
+        "max_drawdown_R": 8.11,
+        "longest_losing_streak": 4,
+        "t_stat": -1.89,
+        "ci_level": 0.9996,
+        "ci_low": -1.395,
+        "ci_high": 0.289
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 9,
+          "net_expectancy_R": -0.621
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 7,
+          "net_expectancy_R": -1.358
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 7,
+          "net_expectancy_R": -0.727
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 4,
+          "net_expectancy_R": -0.397
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 9,
+          "net_expectancy_R": -0.945
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 5,
+          "net_expectancy_R": -1.186
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 6,
+          "net_expectancy_R": -1.111
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 5,
+          "net_expectancy_R": -0.319
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 3,
+          "net_expectancy_R": -1.245
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 3,
+          "net_expectancy_R": -0.494
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 5,
+          "net_expectancy_R": -0.008
+        }
+      ],
+      "folds_positive_fraction": 0.0,
+      "by_regime_descriptive": {
+        "transition": {
+          "trades": 9,
+          "win_rate": 0.444,
+          "net_expectancy_R": -0.585,
+          "total_net_R": -5.26
+        },
+        "trend": {
+          "trades": 67,
+          "win_rate": 0.299,
+          "net_expectancy_R": -0.73,
+          "total_net_R": -48.9
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 14,
+          "win_rate": 0.357,
+          "net_expectancy_R": -0.521,
+          "total_net_R": -7.3
+        },
+        "04-08h UTC": {
+          "trades": 7,
+          "win_rate": 0.571,
+          "net_expectancy_R": -0.415,
+          "total_net_R": -2.9
+        },
+        "08-12h UTC": {
+          "trades": 13,
+          "win_rate": 0.154,
+          "net_expectancy_R": -1.028,
+          "total_net_R": -13.36
+        },
+        "12-16h UTC": {
+          "trades": 24,
+          "win_rate": 0.375,
+          "net_expectancy_R": -0.602,
+          "total_net_R": -14.46
+        },
+        "16-20h UTC": {
+          "trades": 10,
+          "win_rate": 0.3,
+          "net_expectancy_R": -0.618,
+          "total_net_R": -6.18
+        },
+        "20-24h UTC": {
+          "trades": 8,
+          "win_rate": 0.125,
+          "net_expectancy_R": -1.246,
+          "total_net_R": -9.97
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.099,
+            "win_rate": 0.5,
+            "total_net_R": -1.4
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.185,
+            "win_rate": 0.5,
+            "total_net_R": -2.6
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.315,
+            "win_rate": 0.5,
+            "total_net_R": -4.4
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.532,
+            "win_rate": 0.429,
+            "total_net_R": -7.5
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -0.966,
+            "win_rate": 0.214,
+            "total_net_R": -13.5
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.833,
+            "win_rate": 0.0,
+            "total_net_R": -25.7
+          }
+        ],
+        "breakeven_fee_pct": -0.023,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.245,
+            "win_rate": 0.395,
+            "total_net_R": -18.6
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.338,
+            "win_rate": 0.382,
+            "total_net_R": -25.7
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.479,
+            "win_rate": 0.382,
+            "total_net_R": -36.4
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.713,
+            "win_rate": 0.316,
+            "total_net_R": -54.2
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.18,
+            "win_rate": 0.184,
+            "total_net_R": -89.7
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -2.116,
+            "win_rate": 0.026,
+            "total_net_R": -160.8
+          }
+        ],
+        "breakeven_fee_pct": -0.052,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 14 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "range_bounce": {
+      "label": "range_bounce@1.0#6ed88bd5",
+      "spec": {
+        "name": "range_bounce",
+        "version": "1.0",
+        "hypothesis": "In a sideways market, a dip under the lower band that closes back inside tends to return to the middle.",
+        "why_crypto": "Crypto spends long stretches in ranges between big moves; weekends in particular can be quiet and range-bound.",
+        "trigger": "1-hour ADX under 20, a dip under the lower Bollinger band, a close back above it, RSI under 40, and a green candle.",
+        "stop_logic": "1.2 x ATR below entry.",
+        "targets": "Half at 1R, half at 2R.",
+        "holding": "15 minutes to 3 hours"
+      },
+      "stop_atr": 1.2,
+      "t1_r": 1.0,
+      "t2_r": 2.0,
+      "blended_rr": 1.5,
+      "all_sample_in_sample_reference": {
+        "trades": 188,
+        "win_rate": 0.186,
+        "avg_win_R": 0.578,
+        "avg_loss_R": -1.577,
+        "gross_expectancy_R": -0.205,
+        "net_expectancy_R": -1.176,
+        "cost_per_trade_R": 0.97,
+        "total_net_R": -221.05,
+        "profit_factor": 0.08,
+        "max_drawdown_R": 221.36,
+        "longest_losing_streak": 15,
+        "t_stat": -15.47,
+        "ci_level": 0.9996,
+        "ci_low": -1.419,
+        "ci_high": -0.928
+      },
+      "train": {
+        "trades": 87,
+        "win_rate": 0.218,
+        "avg_win_R": 0.562,
+        "avg_loss_R": -1.632,
+        "gross_expectancy_R": -0.209,
+        "net_expectancy_R": -1.153,
+        "cost_per_trade_R": 0.944,
+        "total_net_R": -100.33,
+        "profit_factor": 0.1,
+        "max_drawdown_R": 100.69,
+        "longest_losing_streak": 15,
+        "t_stat": -9.84,
+        "ci_level": 0.9996,
+        "ci_low": -1.5,
+        "ci_high": -0.735
+      },
+      "validation": {
+        "trades": 42,
+        "win_rate": 0.119,
+        "avg_win_R": 0.683,
+        "avg_loss_R": -1.607,
+        "gross_expectancy_R": -0.245,
+        "net_expectancy_R": -1.334,
+        "cost_per_trade_R": 1.089,
+        "total_net_R": -56.03,
+        "profit_factor": 0.06,
+        "max_drawdown_R": 55.66,
+        "longest_losing_streak": 15,
+        "t_stat": -8.96,
+        "ci_level": 0.9996,
+        "ci_low": -1.786,
+        "ci_high": -0.816
+      },
+      "out_of_sample_reported_once": {
+        "trades": 59,
+        "win_rate": 0.186,
+        "avg_win_R": 0.558,
+        "avg_loss_R": -1.476,
+        "gross_expectancy_R": -0.172,
+        "net_expectancy_R": -1.097,
+        "cost_per_trade_R": 0.925,
+        "total_net_R": -64.7,
+        "profit_factor": 0.09,
+        "max_drawdown_R": 64.04,
+        "longest_losing_streak": 15,
+        "t_stat": -8.23,
+        "ci_level": 0.9996,
+        "ci_low": -1.526,
+        "ci_high": -0.6
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 6,
+          "net_expectancy_R": -1.63
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 16,
+          "net_expectancy_R": -1.214
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 15,
+          "net_expectancy_R": -1.583
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 6,
+          "net_expectancy_R": -0.956
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 9,
+          "net_expectancy_R": -1.39
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 9,
+          "net_expectancy_R": -1.242
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 13,
+          "net_expectancy_R": -1.484
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 12,
+          "net_expectancy_R": -1.237
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 17,
+          "net_expectancy_R": -1.187
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 16,
+          "net_expectancy_R": -1.317
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 18,
+          "net_expectancy_R": -1.03
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 16,
+          "net_expectancy_R": -0.976
+        }
+      ],
+      "folds_positive_fraction": 0.0,
+      "by_regime_descriptive": {
+        "range": {
+          "trades": 26,
+          "win_rate": 0.115,
+          "net_expectancy_R": -1.133,
+          "total_net_R": -29.45
+        },
+        "transition": {
+          "trades": 59,
+          "win_rate": 0.186,
+          "net_expectancy_R": -1.233,
+          "total_net_R": -72.75
+        },
+        "trend": {
+          "trades": 103,
+          "win_rate": 0.204,
+          "net_expectancy_R": -1.154,
+          "total_net_R": -118.84
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 33,
+          "win_rate": 0.242,
+          "net_expectancy_R": -1.24,
+          "total_net_R": -40.91
+        },
+        "04-08h UTC": {
+          "trades": 31,
+          "win_rate": 0.194,
+          "net_expectancy_R": -1.378,
+          "total_net_R": -42.71
+        },
+        "08-12h UTC": {
+          "trades": 33,
+          "win_rate": 0.182,
+          "net_expectancy_R": -1.124,
+          "total_net_R": -37.1
+        },
+        "12-16h UTC": {
+          "trades": 49,
+          "win_rate": 0.163,
+          "net_expectancy_R": -1.144,
+          "total_net_R": -56.05
+        },
+        "16-20h UTC": {
+          "trades": 25,
+          "win_rate": 0.04,
+          "net_expectancy_R": -1.198,
+          "total_net_R": -29.94
+        },
+        "20-24h UTC": {
+          "trades": 17,
+          "win_rate": 0.353,
+          "net_expectancy_R": -0.843,
+          "total_net_R": -14.34
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.455,
+            "win_rate": 0.339,
+            "total_net_R": -26.8
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.583,
+            "win_rate": 0.322,
+            "total_net_R": -34.4
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.776,
+            "win_rate": 0.305,
+            "total_net_R": -45.8
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -1.097,
+            "win_rate": 0.186,
+            "total_net_R": -64.7
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.738,
+            "win_rate": 0.068,
+            "total_net_R": -102.6
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -3.022,
+            "win_rate": 0.0,
+            "total_net_R": -178.3
+          }
+        ],
+        "breakeven_fee_pct": -0.071,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.507,
+            "win_rate": 0.314,
+            "total_net_R": -95.3
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.641,
+            "win_rate": 0.298,
+            "total_net_R": -120.5
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.841,
+            "win_rate": 0.271,
+            "total_net_R": -158.2
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -1.176,
+            "win_rate": 0.186,
+            "total_net_R": -221.0
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.845,
+            "win_rate": 0.074,
+            "total_net_R": -346.8
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -3.182,
+            "win_rate": 0.016,
+            "total_net_R": -598.2
+          }
+        ],
+        "breakeven_fee_pct": -0.076,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 59 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "btc_lead": {
+      "label": "btc_lead@1.0#314a476d",
+      "spec": {
+        "name": "btc_lead",
+        "version": "1.0",
+        "hypothesis": "When Bitcoin makes a big move up and the coin has barely moved yet, the coin tends to catch up.",
+        "why_crypto": "Bitcoin leads the rest of the crypto market; smaller coins often follow with a delay.",
+        "trigger": "Bitcoin's last-hour gain is at least 1.5x its typical hour while this coin gained under 40% of that, on a green candle.",
+        "stop_logic": "1.5 x ATR below entry.",
+        "targets": "Half at 1R, half at 2R.",
+        "holding": "15 minutes to 2 hours"
+      },
+      "stop_atr": 1.5,
+      "t1_r": 1.0,
+      "t2_r": 2.0,
+      "blended_rr": 1.5,
+      "all_sample_in_sample_reference": {
+        "trades": 25,
+        "win_rate": 0.28,
+        "avg_win_R": 0.489,
+        "avg_loss_R": -1.675,
+        "gross_expectancy_R": -0.136,
+        "net_expectancy_R": -1.069,
+        "cost_per_trade_R": 0.933,
+        "total_net_R": -26.72,
+        "profit_factor": 0.11,
+        "max_drawdown_R": 25.01,
+        "longest_losing_streak": 5,
+        "t_stat": -4.65,
+        "ci_level": 0.9996,
+        "ci_low": -1.783,
+        "ci_high": -0.372
+      },
+      "train": {
+        "trades": 9,
+        "win_rate": 0.222,
+        "avg_win_R": 0.222,
+        "avg_loss_R": -1.617,
+        "gross_expectancy_R": -0.425,
+        "net_expectancy_R": -1.208,
+        "cost_per_trade_R": 0.784,
+        "total_net_R": -10.88,
+        "profit_factor": 0.04,
+        "max_drawdown_R": 9.49,
+        "longest_losing_streak": 5,
+        "t_stat": -4.27,
+        "ci_level": 0.9996,
+        "ci_low": -1.814,
+        "ci_high": -0.316
+      },
+      "validation": {
+        "trades": 13,
+        "win_rate": 0.308,
+        "avg_win_R": 0.537,
+        "avg_loss_R": -1.742,
+        "gross_expectancy_R": 0.074,
+        "net_expectancy_R": -1.041,
+        "cost_per_trade_R": 1.115,
+        "total_net_R": -13.53,
+        "profit_factor": 0.14,
+        "max_drawdown_R": 12.81,
+        "longest_losing_streak": 5,
+        "t_stat": -2.8,
+        "ci_level": 0.9996,
+        "ci_low": -2.151,
+        "ci_high": 0.144
+      },
+      "out_of_sample_reported_once": {
+        "trades": 3,
+        "win_rate": 0.333,
+        "avg_win_R": 0.834,
+        "avg_loss_R": -1.573,
+        "gross_expectancy_R": -0.176,
+        "net_expectancy_R": -0.771,
+        "cost_per_trade_R": 0.594,
+        "total_net_R": -2.31,
+        "profit_factor": 0.27,
+        "max_drawdown_R": 1.79,
+        "longest_losing_streak": 1,
+        "t_stat": -0.95,
+        "ci_level": 0.9996,
+        "ci_low": -1.789,
+        "ci_high": 0.834
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 2,
+          "net_expectancy_R": -1.296
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 1,
+          "net_expectancy_R": -1.733
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 3,
+          "net_expectancy_R": -1.124
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 1,
+          "net_expectancy_R": -1.432
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 4,
+          "net_expectancy_R": -1.505
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 3,
+          "net_expectancy_R": -1.354
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 5,
+          "net_expectancy_R": -0.404
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 3,
+          "net_expectancy_R": -0.771
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 0,
+          "net_expectancy_R": null
+        }
+      ],
+      "folds_positive_fraction": 0.0,
+      "by_regime_descriptive": {
+        "range": {
+          "trades": 5,
+          "win_rate": 0.4,
+          "net_expectancy_R": -0.827,
+          "total_net_R": -4.13
+        },
+        "transition": {
+          "trades": 6,
+          "win_rate": 0.333,
+          "net_expectancy_R": -1.194,
+          "total_net_R": -7.16
+        },
+        "trend": {
+          "trades": 14,
+          "win_rate": 0.214,
+          "net_expectancy_R": -1.102,
+          "total_net_R": -15.43
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.21,
+          "total_net_R": -1.21
+        },
+        "08-12h UTC": {
+          "trades": 4,
+          "win_rate": 0.25,
+          "net_expectancy_R": -1.234,
+          "total_net_R": -4.94
+        },
+        "12-16h UTC": {
+          "trades": 15,
+          "win_rate": 0.4,
+          "net_expectancy_R": -0.825,
+          "total_net_R": -12.38
+        },
+        "16-20h UTC": {
+          "trades": 3,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.767,
+          "total_net_R": -5.3
+        },
+        "20-24h UTC": {
+          "trades": 2,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.447,
+          "total_net_R": -2.89
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.366,
+            "win_rate": 0.333,
+            "total_net_R": -1.1
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.447,
+            "win_rate": 0.333,
+            "total_net_R": -1.3
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.568,
+            "win_rate": 0.333,
+            "total_net_R": -1.7
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.771,
+            "win_rate": 0.333,
+            "total_net_R": -2.3
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.175,
+            "win_rate": 0.333,
+            "total_net_R": -3.5
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.984,
+            "win_rate": 0.0,
+            "total_net_R": -6.0
+          }
+        ],
+        "breakeven_fee_pct": -0.091,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.424,
+            "win_rate": 0.32,
+            "total_net_R": -10.6
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.553,
+            "win_rate": 0.32,
+            "total_net_R": -13.8
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.746,
+            "win_rate": 0.32,
+            "total_net_R": -18.7
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -1.069,
+            "win_rate": 0.28,
+            "total_net_R": -26.7
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.714,
+            "win_rate": 0.08,
+            "total_net_R": -42.8
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -3.004,
+            "win_rate": 0.0,
+            "total_net_R": -75.1
+          }
+        ],
+        "breakeven_fee_pct": -0.066,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 3 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "support_bounce": {
+      "label": "support_bounce@1.0#47b0400e",
+      "spec": {
+        "name": "support_bounce",
+        "version": "1.0",
+        "hypothesis": "In an uptrend (higher highs and higher lows), price that dips back to the last higher low and is rejected tends to resume up.",
+        "why_crypto": "Classic chart support. Crypto trends persist and dips to prior swing lows are widely watched, so reactions there are common.",
+        "trigger": "Uptrend structure on the entry chart and the 1h chart; a candle dips to within a quarter ATR of the last swing low (never more than one ATR below it) and closes back above it in the top part of its range.",
+        "stop_logic": "1.5 x ATR below entry.",
+        "targets": "Half at 1.5R, half at 3R.",
+        "holding": "1 to 6 hours"
+      },
+      "stop_atr": 1.5,
+      "t1_r": 1.5,
+      "t2_r": 3.0,
+      "blended_rr": 2.25,
+      "all_sample_in_sample_reference": {
+        "trades": 142,
+        "win_rate": 0.289,
+        "avg_win_R": 1.026,
+        "avg_loss_R": -1.713,
+        "gross_expectancy_R": -0.068,
+        "net_expectancy_R": -0.922,
+        "cost_per_trade_R": 0.854,
+        "total_net_R": -130.99,
+        "profit_factor": 0.24,
+        "max_drawdown_R": 130.01,
+        "longest_losing_streak": 9,
+        "t_stat": -8.25,
+        "ci_level": 0.9996,
+        "ci_low": -1.306,
+        "ci_high": -0.568
+      },
+      "train": {
+        "trades": 74,
+        "win_rate": 0.324,
+        "avg_win_R": 0.899,
+        "avg_loss_R": -1.699,
+        "gross_expectancy_R": -0.054,
+        "net_expectancy_R": -0.856,
+        "cost_per_trade_R": 0.802,
+        "total_net_R": -63.37,
+        "profit_factor": 0.25,
+        "max_drawdown_R": 62.39,
+        "longest_losing_streak": 9,
+        "t_stat": -5.62,
+        "ci_level": 0.9996,
+        "ci_low": -1.331,
+        "ci_high": -0.363
+      },
+      "validation": {
+        "trades": 42,
+        "win_rate": 0.286,
+        "avg_win_R": 1.178,
+        "avg_loss_R": -1.752,
+        "gross_expectancy_R": 0.059,
+        "net_expectancy_R": -0.915,
+        "cost_per_trade_R": 0.974,
+        "total_net_R": -38.41,
+        "profit_factor": 0.27,
+        "max_drawdown_R": 43.35,
+        "longest_losing_streak": 9,
+        "t_stat": -4.1,
+        "ci_level": 0.9996,
+        "ci_low": -1.584,
+        "ci_high": -0.265
+      },
+      "out_of_sample_reported_once": {
+        "trades": 26,
+        "win_rate": 0.192,
+        "avg_win_R": 1.268,
+        "avg_loss_R": -1.693,
+        "gross_expectancy_R": -0.312,
+        "net_expectancy_R": -1.123,
+        "cost_per_trade_R": 0.812,
+        "total_net_R": -29.21,
+        "profit_factor": 0.18,
+        "max_drawdown_R": 27.46,
+        "longest_losing_streak": 9,
+        "t_stat": -4.67,
+        "ci_level": 0.9996,
+        "ci_low": -1.761,
+        "ci_high": -0.329
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 12,
+          "net_expectancy_R": -0.365
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 7,
+          "net_expectancy_R": -1.174
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 6,
+          "net_expectancy_R": -0.464
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 18,
+          "net_expectancy_R": -1.196
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 11,
+          "net_expectancy_R": -0.961
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 12,
+          "net_expectancy_R": -0.99
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 11,
+          "net_expectancy_R": -0.983
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 14,
+          "net_expectancy_R": -1.528
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 6,
+          "net_expectancy_R": 0.641
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 11,
+          "net_expectancy_R": -1.439
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 7,
+          "net_expectancy_R": -1.402
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 7,
+          "net_expectancy_R": -0.299
+        }
+      ],
+      "folds_positive_fraction": 0.08333333333333333,
+      "by_regime_descriptive": {
+        "range": {
+          "trades": 42,
+          "win_rate": 0.214,
+          "net_expectancy_R": -1.141,
+          "total_net_R": -47.92
+        },
+        "transition": {
+          "trades": 26,
+          "win_rate": 0.231,
+          "net_expectancy_R": -1.167,
+          "total_net_R": -30.33
+        },
+        "trend": {
+          "trades": 74,
+          "win_rate": 0.351,
+          "net_expectancy_R": -0.713,
+          "total_net_R": -52.74
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 27,
+          "win_rate": 0.37,
+          "net_expectancy_R": -0.699,
+          "total_net_R": -18.87
+        },
+        "04-08h UTC": {
+          "trades": 13,
+          "win_rate": 0.308,
+          "net_expectancy_R": -0.878,
+          "total_net_R": -11.42
+        },
+        "08-12h UTC": {
+          "trades": 25,
+          "win_rate": 0.2,
+          "net_expectancy_R": -1.143,
+          "total_net_R": -28.58
+        },
+        "12-16h UTC": {
+          "trades": 35,
+          "win_rate": 0.314,
+          "net_expectancy_R": -0.827,
+          "total_net_R": -28.93
+        },
+        "16-20h UTC": {
+          "trades": 17,
+          "win_rate": 0.294,
+          "net_expectancy_R": -1.043,
+          "total_net_R": -17.73
+        },
+        "20-24h UTC": {
+          "trades": 25,
+          "win_rate": 0.24,
+          "net_expectancy_R": -1.018,
+          "total_net_R": -25.46
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.565,
+            "win_rate": 0.192,
+            "total_net_R": -14.7
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.676,
+            "win_rate": 0.192,
+            "total_net_R": -17.6
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.844,
+            "win_rate": 0.192,
+            "total_net_R": -21.9
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -1.123,
+            "win_rate": 0.192,
+            "total_net_R": -29.2
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.682,
+            "win_rate": 0.154,
+            "total_net_R": -43.7
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -2.8,
+            "win_rate": 0.077,
+            "total_net_R": -72.8
+          }
+        ],
+        "breakeven_fee_pct": -0.101,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.333,
+            "win_rate": 0.31,
+            "total_net_R": -47.3
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.451,
+            "win_rate": 0.31,
+            "total_net_R": -64.0
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.628,
+            "win_rate": 0.296,
+            "total_net_R": -89.1
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.922,
+            "win_rate": 0.289,
+            "total_net_R": -131.0
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.512,
+            "win_rate": 0.197,
+            "total_net_R": -214.7
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -2.691,
+            "win_rate": 0.07,
+            "total_net_R": -382.2
+          }
+        ],
+        "breakeven_fee_pct": -0.056,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 26 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "swing_breakout": {
+      "label": "swing_breakout@1.0#c070786d",
+      "spec": {
+        "name": "swing_breakout",
+        "version": "1.0",
+        "hypothesis": "A strong close above the last confirmed swing high, on above-normal volume, in an uptrend, tends to continue.",
+        "why_crypto": "Classic breakout above resistance. Stops resting above swing highs add fuel when they are taken out.",
+        "trigger": "First candle close above the last confirmed swing high, in the top 30% of its range, volume at least 1.3x normal, and the entry-chart structure is not a downtrend.",
+        "stop_logic": "2 x ATR below entry.",
+        "targets": "Half at 1.5R, half at 3R.",
+        "holding": "1 to 8 hours"
+      },
+      "stop_atr": 2.0,
+      "t1_r": 1.5,
+      "t2_r": 3.0,
+      "blended_rr": 2.25,
+      "all_sample_in_sample_reference": {
+        "trades": 195,
+        "win_rate": 0.344,
+        "avg_win_R": 0.99,
+        "avg_loss_R": -1.364,
+        "gross_expectancy_R": 0.045,
+        "net_expectancy_R": -0.555,
+        "cost_per_trade_R": 0.6,
+        "total_net_R": -108.3,
+        "profit_factor": 0.38,
+        "max_drawdown_R": 108.33,
+        "longest_losing_streak": 15,
+        "t_stat": -6.23,
+        "ci_level": 0.9996,
+        "ci_low": -0.839,
+        "ci_high": -0.241
+      },
+      "train": {
+        "trades": 108,
+        "win_rate": 0.333,
+        "avg_win_R": 1.055,
+        "avg_loss_R": -1.295,
+        "gross_expectancy_R": 0.059,
+        "net_expectancy_R": -0.511,
+        "cost_per_trade_R": 0.57,
+        "total_net_R": -55.23,
+        "profit_factor": 0.41,
+        "max_drawdown_R": 55.78,
+        "longest_losing_streak": 15,
+        "t_stat": -4.26,
+        "ci_level": 0.9996,
+        "ci_low": -0.923,
+        "ci_high": -0.076
+      },
+      "validation": {
+        "trades": 51,
+        "win_rate": 0.392,
+        "avg_win_R": 0.973,
+        "avg_loss_R": -1.52,
+        "gross_expectancy_R": 0.151,
+        "net_expectancy_R": -0.542,
+        "cost_per_trade_R": 0.693,
+        "total_net_R": -27.66,
+        "profit_factor": 0.41,
+        "max_drawdown_R": 34.69,
+        "longest_losing_streak": 7,
+        "t_stat": -2.91,
+        "ci_level": 0.9996,
+        "ci_low": -1.182,
+        "ci_high": 0.046
+      },
+      "out_of_sample_reported_once": {
+        "trades": 36,
+        "win_rate": 0.306,
+        "avg_win_R": 0.807,
+        "avg_loss_R": -1.371,
+        "gross_expectancy_R": -0.147,
+        "net_expectancy_R": -0.706,
+        "cost_per_trade_R": 0.559,
+        "total_net_R": -25.41,
+        "profit_factor": 0.26,
+        "max_drawdown_R": 27.3,
+        "longest_losing_streak": 6,
+        "t_stat": -3.76,
+        "ci_level": 0.9996,
+        "ci_low": -1.323,
+        "ci_high": -0.12
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 14,
+          "net_expectancy_R": -0.058
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 9,
+          "net_expectancy_R": -1.036
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 17,
+          "net_expectancy_R": -0.442
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 16,
+          "net_expectancy_R": -0.395
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 17,
+          "net_expectancy_R": 0.239
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 14,
+          "net_expectancy_R": -0.363
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 17,
+          "net_expectancy_R": -0.977
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 11,
+          "net_expectancy_R": -1.082
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 12,
+          "net_expectancy_R": 0.216
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 13,
+          "net_expectancy_R": -0.643
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 11,
+          "net_expectancy_R": -1.25
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 8,
+          "net_expectancy_R": -0.442
+        }
+      ],
+      "folds_positive_fraction": 0.16666666666666666,
+      "by_regime_descriptive": {
+        "range": {
+          "trades": 63,
+          "win_rate": 0.381,
+          "net_expectancy_R": -0.51,
+          "total_net_R": -32.16
+        },
+        "transition": {
+          "trades": 36,
+          "win_rate": 0.278,
+          "net_expectancy_R": -0.606,
+          "total_net_R": -21.8
+        },
+        "trend": {
+          "trades": 96,
+          "win_rate": 0.344,
+          "net_expectancy_R": -0.566,
+          "total_net_R": -54.34
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 32,
+          "win_rate": 0.406,
+          "net_expectancy_R": -0.463,
+          "total_net_R": -14.82
+        },
+        "04-08h UTC": {
+          "trades": 21,
+          "win_rate": 0.333,
+          "net_expectancy_R": -0.673,
+          "total_net_R": -14.14
+        },
+        "08-12h UTC": {
+          "trades": 29,
+          "win_rate": 0.31,
+          "net_expectancy_R": -0.895,
+          "total_net_R": -25.95
+        },
+        "12-16h UTC": {
+          "trades": 52,
+          "win_rate": 0.404,
+          "net_expectancy_R": -0.298,
+          "total_net_R": -15.51
+        },
+        "16-20h UTC": {
+          "trades": 34,
+          "win_rate": 0.294,
+          "net_expectancy_R": -0.494,
+          "total_net_R": -16.79
+        },
+        "20-24h UTC": {
+          "trades": 27,
+          "win_rate": 0.259,
+          "net_expectancy_R": -0.782,
+          "total_net_R": -21.11
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.321,
+            "win_rate": 0.361,
+            "total_net_R": -11.5
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.398,
+            "win_rate": 0.333,
+            "total_net_R": -14.3
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.513,
+            "win_rate": 0.333,
+            "total_net_R": -18.5
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.706,
+            "win_rate": 0.306,
+            "total_net_R": -25.4
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.091,
+            "win_rate": 0.222,
+            "total_net_R": -39.3
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.862,
+            "win_rate": 0.083,
+            "total_net_R": -67.0
+          }
+        ],
+        "breakeven_fee_pct": -0.083,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.137,
+            "win_rate": 0.385,
+            "total_net_R": -26.6
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.22,
+            "win_rate": 0.374,
+            "total_net_R": -43.0
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.346,
+            "win_rate": 0.364,
+            "total_net_R": -67.5
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.555,
+            "win_rate": 0.344,
+            "total_net_R": -108.3
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -0.974,
+            "win_rate": 0.236,
+            "total_net_R": -190.0
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.812,
+            "win_rate": 0.123,
+            "total_net_R": -353.3
+          }
+        ],
+        "breakeven_fee_pct": -0.033,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 36 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "steady_scalper": {
+      "label": "steady_scalper@1.0#0d1daff4",
+      "spec": {
+        "name": "steady_scalper",
+        "version": "1.0",
+        "hypothesis": "Same entries as the trend pullback, but with tiny targets and a wide stop to win most trades.",
+        "why_crypto": "Shows why a high win rate alone does not mean making money: many small wins can be erased by a few large losses.",
+        "trigger": "Same as trend_pullback.",
+        "stop_logic": "2.5 x ATR below entry.",
+        "targets": "Half at 0.4R, half at 0.8R.",
+        "holding": "15 minutes to 3 hours"
+      },
+      "stop_atr": 2.5,
+      "t1_r": 0.4,
+      "t2_r": 0.8,
+      "blended_rr": 0.6000000000000001,
+      "all_sample_in_sample_reference": {
+        "trades": 487,
+        "win_rate": 0.257,
+        "avg_win_R": 0.243,
+        "avg_loss_R": -0.888,
+        "gross_expectancy_R": -0.13,
+        "net_expectancy_R": -0.598,
+        "cost_per_trade_R": 0.468,
+        "total_net_R": -291.18,
+        "profit_factor": 0.09,
+        "max_drawdown_R": 291.57,
+        "longest_losing_streak": 22,
+        "t_stat": -18.99,
+        "ci_level": 0.9996,
+        "ci_low": -0.686,
+        "ci_high": -0.495
+      },
+      "train": {
+        "trades": 245,
+        "win_rate": 0.273,
+        "avg_win_R": 0.233,
+        "avg_loss_R": -0.853,
+        "gross_expectancy_R": -0.106,
+        "net_expectancy_R": -0.556,
+        "cost_per_trade_R": 0.45,
+        "total_net_R": -136.15,
+        "profit_factor": 0.1,
+        "max_drawdown_R": 136.55,
+        "longest_losing_streak": 17,
+        "t_stat": -12.63,
+        "ci_level": 0.9996,
+        "ci_low": -0.71,
+        "ci_high": -0.413
+      },
+      "validation": {
+        "trades": 150,
+        "win_rate": 0.207,
+        "avg_win_R": 0.26,
+        "avg_loss_R": -0.901,
+        "gross_expectancy_R": -0.145,
+        "net_expectancy_R": -0.661,
+        "cost_per_trade_R": 0.517,
+        "total_net_R": -99.17,
+        "profit_factor": 0.08,
+        "max_drawdown_R": 97.82,
+        "longest_losing_streak": 22,
+        "t_stat": -11.8,
+        "ci_level": 0.9996,
+        "ci_low": -0.835,
+        "ci_high": -0.474
+      },
+      "out_of_sample_reported_once": {
+        "trades": 92,
+        "win_rate": 0.293,
+        "avg_win_R": 0.248,
+        "avg_loss_R": -0.963,
+        "gross_expectancy_R": -0.168,
+        "net_expectancy_R": -0.607,
+        "cost_per_trade_R": 0.439,
+        "total_net_R": -55.86,
+        "profit_factor": 0.11,
+        "max_drawdown_R": 54.83,
+        "longest_losing_streak": 11,
+        "t_stat": -8.06,
+        "ci_level": 0.9996,
+        "ci_low": -0.871,
+        "ci_high": -0.392
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 51,
+          "net_expectancy_R": -0.616
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 14,
+          "net_expectancy_R": -0.344
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 39,
+          "net_expectancy_R": -0.393
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 44,
+          "net_expectancy_R": -0.549
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 38,
+          "net_expectancy_R": -0.683
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 37,
+          "net_expectancy_R": -0.498
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 37,
+          "net_expectancy_R": -0.703
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 48,
+          "net_expectancy_R": -0.922
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 37,
+          "net_expectancy_R": -0.474
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 32,
+          "net_expectancy_R": -0.563
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 25,
+          "net_expectancy_R": -0.755
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 22,
+          "net_expectancy_R": -0.633
+        }
+      ],
+      "folds_positive_fraction": 0.0,
+      "by_regime_descriptive": {
+        "transition": {
+          "trades": 121,
+          "win_rate": 0.289,
+          "net_expectancy_R": -0.591,
+          "total_net_R": -71.46
+        },
+        "trend": {
+          "trades": 366,
+          "win_rate": 0.246,
+          "net_expectancy_R": -0.6,
+          "total_net_R": -219.72
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 80,
+          "win_rate": 0.312,
+          "net_expectancy_R": -0.566,
+          "total_net_R": -45.24
+        },
+        "04-08h UTC": {
+          "trades": 62,
+          "win_rate": 0.161,
+          "net_expectancy_R": -0.554,
+          "total_net_R": -34.34
+        },
+        "08-12h UTC": {
+          "trades": 81,
+          "win_rate": 0.259,
+          "net_expectancy_R": -0.598,
+          "total_net_R": -48.47
+        },
+        "12-16h UTC": {
+          "trades": 107,
+          "win_rate": 0.318,
+          "net_expectancy_R": -0.588,
+          "total_net_R": -62.87
+        },
+        "16-20h UTC": {
+          "trades": 73,
+          "win_rate": 0.219,
+          "net_expectancy_R": -0.57,
+          "total_net_R": -41.57
+        },
+        "20-24h UTC": {
+          "trades": 84,
+          "win_rate": 0.226,
+          "net_expectancy_R": -0.699,
+          "total_net_R": -58.68
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.297,
+            "win_rate": 0.457,
+            "total_net_R": -27.3
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.359,
+            "win_rate": 0.446,
+            "total_net_R": -33.0
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.452,
+            "win_rate": 0.37,
+            "total_net_R": -41.6
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.607,
+            "win_rate": 0.293,
+            "total_net_R": -55.9
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -0.918,
+            "win_rate": 0.13,
+            "total_net_R": -84.4
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.538,
+            "win_rate": 0.022,
+            "total_net_R": -141.5
+          }
+        ],
+        "breakeven_fee_pct": -0.096,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.267,
+            "win_rate": 0.466,
+            "total_net_R": -130.1
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.333,
+            "win_rate": 0.444,
+            "total_net_R": -162.3
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.432,
+            "win_rate": 0.366,
+            "total_net_R": -210.6
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.598,
+            "win_rate": 0.257,
+            "total_net_R": -291.2
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -0.929,
+            "win_rate": 0.109,
+            "total_net_R": -452.3
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.59,
+            "win_rate": 0.01,
+            "total_net_R": -774.5
+          }
+        ],
+        "breakeven_fee_pct": -0.081,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 92 out-of-sample trades; at least 100 are required before any claim"
+    },
+    "zone_rejection": {
+      "label": "zone_rejection@1.0#27348c24",
+      "spec": {
+        "name": "zone_rejection",
+        "version": "1.0",
+        "hypothesis": "A candle that dips into a strong support zone and is rejected, while the bigger trend is up and there is room to run, tends to bounce.",
+        "why_crypto": "How chart traders actually use support: only strong zones, only with the bigger trend, only with a rejection candle, stop behind the zone.",
+        "trigger": "Bullish rejection candle (closes in the top 40% of its range, lower wick at least 40% of range, range at least 0.8 ATR) while the 1-hour trend is up; then the chart checklist must pass: bigger trend up, strong support zone touched, entry within 1.5 ATR of it.",
+        "stop_logic": "Just below the support zone (chart-based).",
+        "targets": "Just under the next resistance zones; at least 2R of room is required.",
+        "holding": "1 to 12 hours"
+      },
+      "stop_atr": 1.5,
+      "t1_r": 1.5,
+      "t2_r": 3.0,
+      "blended_rr": 2.25,
+      "all_sample_in_sample_reference": {
+        "trades": 11,
+        "win_rate": 0.273,
+        "avg_win_R": 0.732,
+        "avg_loss_R": -1.404,
+        "gross_expectancy_R": -0.285,
+        "net_expectancy_R": -0.821,
+        "cost_per_trade_R": 0.536,
+        "total_net_R": -9.03,
+        "profit_factor": 0.2,
+        "max_drawdown_R": 9.32,
+        "longest_losing_streak": 3,
+        "t_stat": -2.48,
+        "ci_level": 0.9996,
+        "ci_low": -1.711,
+        "ci_high": 0.297
+      },
+      "train": {
+        "trades": 8,
+        "win_rate": 0.25,
+        "avg_win_R": 0.366,
+        "avg_loss_R": -1.555,
+        "gross_expectancy_R": -0.452,
+        "net_expectancy_R": -1.075,
+        "cost_per_trade_R": 0.623,
+        "total_net_R": -8.6,
+        "profit_factor": 0.08,
+        "max_drawdown_R": 7.42,
+        "longest_losing_streak": 3,
+        "t_stat": -3.33,
+        "ci_level": 0.9996,
+        "ci_low": -1.742,
+        "ci_high": -0.076
+      },
+      "validation": {
+        "trades": 2,
+        "win_rate": 0.0,
+        "avg_win_R": 0.0,
+        "avg_loss_R": -0.949,
+        "gross_expectancy_R": -0.617,
+        "net_expectancy_R": -0.949,
+        "cost_per_trade_R": 0.332,
+        "total_net_R": -1.9,
+        "profit_factor": 0.0,
+        "max_drawdown_R": 0.45,
+        "longest_losing_streak": 2,
+        "t_stat": -1.91,
+        "ci_level": 0.9996,
+        "ci_low": -1.445,
+        "ci_high": -0.453
+      },
+      "out_of_sample_reported_once": {
+        "trades": 1,
+        "win_rate": 1.0,
+        "avg_win_R": 1.463,
+        "avg_loss_R": 0.0,
+        "gross_expectancy_R": 1.716,
+        "net_expectancy_R": 1.463,
+        "cost_per_trade_R": 0.253,
+        "total_net_R": 1.46,
+        "profit_factor": null,
+        "max_drawdown_R": 0.0,
+        "longest_losing_streak": 0,
+        "t_stat": null,
+        "ci_level": 0.9996,
+        "ci_low": NaN,
+        "ci_high": NaN
+      },
+      "walk_forward_folds": [
+        {
+          "test": "2025-12-21..2026-01-19",
+          "trades": 2,
+          "net_expectancy_R": -1.724
+        },
+        {
+          "test": "2026-01-20..2026-02-18",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-02-19..2026-03-20",
+          "trades": 1,
+          "net_expectancy_R": 0.449
+        },
+        {
+          "test": "2026-03-21..2026-04-19",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-04-20..2026-05-19",
+          "trades": 4,
+          "net_expectancy_R": -1.106
+        },
+        {
+          "test": "2026-05-20..2026-06-18",
+          "trades": 1,
+          "net_expectancy_R": -1.445
+        },
+        {
+          "test": "2026-06-19..2026-07-18",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-07-19..2026-08-17",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-08-18..2026-09-16",
+          "trades": 1,
+          "net_expectancy_R": -0.453
+        },
+        {
+          "test": "2026-09-17..2026-10-16",
+          "trades": 1,
+          "net_expectancy_R": 1.463
+        },
+        {
+          "test": "2026-10-17..2026-11-15",
+          "trades": 0,
+          "net_expectancy_R": null
+        },
+        {
+          "test": "2026-11-16..2026-12-15",
+          "trades": 0,
+          "net_expectancy_R": null
+        }
+      ],
+      "folds_positive_fraction": 0.3333333333333333,
+      "by_regime_descriptive": {
+        "range": {
+          "trades": 2,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.311,
+          "total_net_R": -2.62
+        },
+        "transition": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.593,
+          "total_net_R": -1.59
+        },
+        "trend": {
+          "trades": 8,
+          "win_rate": 0.375,
+          "net_expectancy_R": -0.602,
+          "total_net_R": -4.82
+        }
+      },
+      "by_time_block_descriptive": {
+        "00-04h UTC": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.669,
+          "total_net_R": -1.67
+        },
+        "04-08h UTC": {
+          "trades": 3,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.075,
+          "total_net_R": -3.22
+        },
+        "08-12h UTC": {
+          "trades": 2,
+          "win_rate": 1.0,
+          "net_expectancy_R": 0.956,
+          "total_net_R": 1.91
+        },
+        "12-16h UTC": {
+          "trades": 4,
+          "win_rate": 0.25,
+          "net_expectancy_R": -1.046,
+          "total_net_R": -4.18
+        },
+        "20-24h UTC": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "net_expectancy_R": -1.87,
+          "total_net_R": -1.87
+        }
+      },
+      "cost_sensitivity_out_of_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": 1.647,
+            "win_rate": 1.0,
+            "total_net_R": 1.6
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": 1.61,
+            "win_rate": 1.0,
+            "total_net_R": 1.6
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": 1.555,
+            "win_rate": 1.0,
+            "total_net_R": 1.6
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": 1.463,
+            "win_rate": 1.0,
+            "total_net_R": 1.5
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": 1.279,
+            "win_rate": 1.0,
+            "total_net_R": 1.3
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": 0.91,
+            "win_rate": 1.0,
+            "total_net_R": 0.9
+          }
+        ],
+        "breakeven_fee_pct": 0.894,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "cost_sensitivity_all_sample": {
+        "rows": [
+          {
+            "fee_pct": 0.0,
+            "net_expectancy_R": -0.46,
+            "win_rate": 0.273,
+            "total_net_R": -5.1
+          },
+          {
+            "fee_pct": 0.02,
+            "net_expectancy_R": -0.532,
+            "win_rate": 0.273,
+            "total_net_R": -5.9
+          },
+          {
+            "fee_pct": 0.05,
+            "net_expectancy_R": -0.641,
+            "win_rate": 0.273,
+            "total_net_R": -7.0
+          },
+          {
+            "fee_pct": 0.1,
+            "net_expectancy_R": -0.821,
+            "win_rate": 0.273,
+            "total_net_R": -9.0
+          },
+          {
+            "fee_pct": 0.2,
+            "net_expectancy_R": -1.182,
+            "win_rate": 0.182,
+            "total_net_R": -13.0
+          },
+          {
+            "fee_pct": 0.4,
+            "net_expectancy_R": -1.904,
+            "win_rate": 0.091,
+            "total_net_R": -20.9
+          }
+        ],
+        "breakeven_fee_pct": -0.127,
+        "note": "Fee per side as % of trade value. If the break-even fee is below your real fee, the average trade loses money."
+      },
+      "top_day_share_of_total_R": null,
+      "verdict": "INSUFFICIENT_SAMPLE",
+      "verdict_reason": "only 1 out-of-sample trades; at least 100 are required before any claim"
+    }
+  },
+  "multiple_testing": {
+    "strategies_evaluated": 10,
+    "family_size": 120,
+    "ci_level_used": 0.99958,
+    "note": "Bonferroni-adjusted across all 120 strategy-by-coin tests, so adding coins makes the pass bar stricter. No parameter search was run, so nothing was tuned on the data."
+  },
+  "warnings": [],
+  "limitations": [
+    "Bootstrap CIs ignore serial correlation between trades.",
+    "AERO trades mainly on the Aerodrome DEX on Base; this uses the Coinbase AERO-USD price as a stand-in, so real DEX costs and slippage can differ.",
+    "Slippage per coin is an assumption (smaller or thinner coins get a larger number). Real fills can be worse, especially in fast markets.",
+    "Only one market regime may be covered; crypto cycles are long.",
+    "Past results do not predict future results."
+  ]
+}
